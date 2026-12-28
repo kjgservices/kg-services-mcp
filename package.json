@@ -1,0 +1,52 @@
+{
+  "name": "kg-services-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for KG SERVICES public data: UK and EU tenders, clinical trials, UK planning, CQC care providers, and food hygiene ratings.",
+  "type": "module",
+  "license": "MIT",
+  "author": "KG SERVICES",
+  "homepage": "https://kg-services.apps.grok.bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kjgservices/kg-services-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kjgservices/kg-services-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "uk-data",
+    "eu-tenders",
+    "clinical-trials",
+    "b2b-data",
+    "public-data",
+    "typescript"
+  ],
+  "bin": {
+    "kg-services-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/smoke.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3"
+  }
+}
