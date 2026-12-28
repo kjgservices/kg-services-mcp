@@ -88,6 +88,10 @@ npm test
 - [Apify Store](https://apify.com/kg-services): Actors for scheduled runs and exports
 - [KG SERVICES Hub](https://kjgservices.co.uk): catalog, API explorer, and automation templates
 
+## Listed on Glama
+
+[![kjgservices/kg-services-mcp MCP server](https://glama.ai/mcp/servers/kjgservices/kg-services-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kjgservices/kg-services-mcp)
+
 ## License
 
 [MIT](LICENSE)
