@@ -1,4 +1,6 @@
 # KG SERVICES MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kjgservices-kg-services-mcp-5be2c51b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kjgservices-kg-services-mcp-5be2c51b)
+
 
 Model Context Protocol server for live UK and EU public data from [KG SERVICES](https://kg-services.apps.grok.bot).
 
