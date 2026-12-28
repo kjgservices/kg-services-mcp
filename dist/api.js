@@ -1,4 +1,4 @@
-export const DEFAULT_API_BASE = "https://kg-services-data-api.apps.grok.bot";
+export const DEFAULT_API_BASE = "https://api.kjgservices.co.uk";
 export function apiBase() {
     const fromEnv = process.env.KG_SERVICES_API_BASE?.trim();
     return (fromEnv && fromEnv.length > 0 ? fromEnv : DEFAULT_API_BASE).replace(/\/+$/, "");

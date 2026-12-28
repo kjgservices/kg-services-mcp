@@ -1,4 +1,4 @@
-export declare const DEFAULT_API_BASE = "https://kg-services-data-api.apps.grok.bot";
+export declare const DEFAULT_API_BASE = "https://api.kjgservices.co.uk";
 export type QueryValue = string | number | boolean | undefined;
 export interface ApiResult {
     status: number;

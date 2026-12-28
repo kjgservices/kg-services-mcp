@@ -1,8 +1,8 @@
 # KG SERVICES MCP Server
 
-Model Context Protocol server for live UK and EU public data from [KG SERVICES](https://kg-services.apps.grok.bot).
+Model Context Protocol server for live UK and EU public data from [KG SERVICES](https://kjgservices.co.uk).
 
-It exposes six read-only tools over stdio. Each tool calls the public [KG SERVICES Data API](https://kg-services-data-api.apps.grok.bot) and returns the API JSON unchanged. No API key is required.
+It exposes six read-only tools over stdio. Each tool calls the public [KG SERVICES Data API](https://api.kjgservices.co.uk) and returns the API JSON unchanged. No API key is required.
 
 ## Tools
 
@@ -26,7 +26,7 @@ It exposes six read-only tools over stdio. Each tool calls the public [KG SERVIC
 | `search_uk_cqc_providers` | `careHome` (`Y`, `N`), `localAuthority`, `region`, `q`, `limit` |
 | `search_uk_food_hygiene` | `name`, `address`, `postcode`, `ratingKey` (`0`–`5`), `businessTypeId`, `localAuthorityId`, `limit` |
 
-Response shapes match the live OpenAPI document: [openapi.json](https://kg-services-data-api.apps.grok.bot/openapi.json).
+Response shapes match the live OpenAPI document: [openapi.json](https://api.kjgservices.co.uk/openapi.json).
 
 ## Quick start
 
@@ -68,7 +68,7 @@ Add this to `.cursor/mcp.json` in a project, or to `~/.cursor/mcp.json`:
 }
 ```
 
-Optional: set `KG_SERVICES_API_BASE` to point the server at another deployment of the same API. The default is `https://kg-services-data-api.apps.grok.bot`.
+Optional: set `KG_SERVICES_API_BASE` to point the server at another deployment of the same API. The default is `https://api.kjgservices.co.uk`.
 
 ## Local development
 
@@ -83,10 +83,10 @@ npm test
 
 ## Related KG SERVICES products
 
-- [KG Radar](https://kg-radar.apps.grok.bot) — web dashboard with CSV/JSON export and watchlists
-- [RapidAPI Hub](https://rapidapi.com/kgservices/api/kg-services-eu-uk-tenders-and-clinical-trials1) — hosted API plans
-- [Apify Store](https://apify.com/kg-services) — Actors for scheduled runs and exports
-- [KG SERVICES Hub](https://kg-services.apps.grok.bot) — catalog, API explorer, and automation templates
+- [KG Radar](https://radar.kjgservices.co.uk): web dashboard with CSV/JSON export and watchlists
+- [RapidAPI Hub](https://rapidapi.com/kgservices/api/kg-services-eu-uk-tenders-and-clinical-trials1): hosted API plans
+- [Apify Store](https://apify.com/kg-services): Actors for scheduled runs and exports
+- [KG SERVICES Hub](https://kjgservices.co.uk): catalog, API explorer, and automation templates
 
 ## License
 
